@@ -27,6 +27,7 @@ The model is trained on a balanced tracking dataset containing 1,000 unique cust
 Ensure you have Python installed, then install the required machine learning dependencies:
 ```bash
 pip install pandas scikit-learn 
+```
 
 ---
 
